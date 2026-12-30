@@ -1,0 +1,10 @@
+{
+  "name": "local-file-lib",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local directory package consumed via file:",
+  "main": "index.js",
+  "dependencies": {
+    "ms": "^2.1.3"
+  }
+}
