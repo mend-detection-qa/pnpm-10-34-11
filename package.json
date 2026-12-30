@@ -1,0 +1,18 @@
+{
+  "name": "nonregistry-sources-virtual-store",
+  "version": "1.0.0",
+  "private": true,
+  "description": "pnpm probe: git, url, file: and link: deps alongside registry deps",
+  "packageManager": "pnpm@10.34.11",
+  "engines": {
+    "node": ">=20.11.1"
+  },
+  "dependencies": {
+    "is-negative": "git+https://github.com/kevva/is-negative.git#1d7e288222b53a0cab90a331f1865220ec29560c",
+    "is-odd": "^3.0.1",
+    "is-positive": "https://registry.npmjs.org/is-positive/-/is-positive-3.1.0.tgz",
+    "linked-lib": "link:./libs/linked-lib",
+    "local-file-lib": "file:./vendor/local-file-lib",
+    "ms": "^2.1.3"
+  }
+}
