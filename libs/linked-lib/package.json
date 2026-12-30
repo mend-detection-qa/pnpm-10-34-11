@@ -1,0 +1,7 @@
+{
+  "name": "linked-lib",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local directory package consumed via link:",
+  "main": "index.js"
+}
