@@ -1,0 +1,109 @@
+{
+  "generated_at": "2026-12-30T22:33:00Z",
+  "packages": {
+    "is-negative": {
+      "dependencies": [],
+      "group": "main",
+      "source": "git",
+      "source_detail": {
+        "commit": "1d7e288222b53a0cab90a331f1865220ec29560c",
+        "lockfile_key": "is-negative@https://codeload.github.com/kevva/is-negative/tar.gz/1d7e288222b53a0cab90a331f1865220ec29560c",
+        "lockfile_resolution": "tarball",
+        "specifier": "git+https://github.com/kevva/is-negative.git#1d7e288222b53a0cab90a331f1865220ec29560c",
+        "tarball": "https://codeload.github.com/kevva/is-negative/tar.gz/1d7e288222b53a0cab90a331f1865220ec29560c",
+        "url": "https://github.com/kevva/is-negative.git"
+      },
+      "version": "2.1.0"
+    },
+    "is-number": {
+      "dependencies": [],
+      "group": "main",
+      "hashes": [
+        "sha512-Wu1VHeILBK8KAWJUAiSZQX94GmOE45Rg6/538fKwiloUu21KncEkYGPqob2oSZ5mUT73vLGrHQjKw3KMPwfDzg=="
+      ],
+      "source": "registry",
+      "version": "6.0.0"
+    },
+    "is-odd": {
+      "dependencies": [
+        "is-number"
+      ],
+      "group": "main",
+      "hashes": [
+        "sha512-CQpnWPrDwmP1+SMHXZhtLtJv90yiyVfluGsX5iNCVkrhQtU3TQHsUWPG9wkdk9Lgd5yNpAg9jQEo90CBaXgWMA=="
+      ],
+      "source": "registry",
+      "version": "3.0.1"
+    },
+    "is-positive": {
+      "dependencies": [],
+      "group": "main",
+      "hashes": [
+        "sha512-8ND1j3y9/HP94TOvGzr69/FgbkX2ruOldhLEsTWwcJVfo4oRjwemJmJxt7RJkKYH8tz7vYBP9JcKQY8CLuJ90Q=="
+      ],
+      "source": "url",
+      "source_detail": {
+        "lockfile_key": "is-positive@https://registry.npmjs.org/is-positive/-/is-positive-3.1.0.tgz",
+        "specifier": "https://registry.npmjs.org/is-positive/-/is-positive-3.1.0.tgz",
+        "url": "https://registry.npmjs.org/is-positive/-/is-positive-3.1.0.tgz"
+      },
+      "version": "3.1.0"
+    },
+    "linked-lib": {
+      "dependencies": [],
+      "group": "main",
+      "source": "local",
+      "source_detail": {
+        "path": "libs/linked-lib",
+        "protocol": "link",
+        "specifier": "link:./libs/linked-lib"
+      },
+      "version": "1.0.0"
+    },
+    "local-file-lib": {
+      "dependencies": [
+        "ms"
+      ],
+      "group": "main",
+      "source": "local",
+      "source_detail": {
+        "lockfile_key": "local-file-lib@file:vendor/local-file-lib",
+        "path": "vendor/local-file-lib",
+        "protocol": "file",
+        "specifier": "file:./vendor/local-file-lib"
+      },
+      "version": "1.0.0"
+    },
+    "ms": {
+      "dependencies": [],
+      "group": "main",
+      "hashes": [
+        "sha512-6FlzubTLZG3J2a/NVCAleEhjzq5oxgHyaCU9yYXvcLsvoVaHJq/s5xXI6/XXP6tz7R9xAOtHnSO/tXtF3WRTlA=="
+      ],
+      "source": "registry",
+      "version": "2.1.3"
+    }
+  },
+  "pm": "pnpm",
+  "pm_version_tested": "10.34.11",
+  "root": {
+    "dependencies": [
+      "is-negative",
+      "is-odd",
+      "is-positive",
+      "linked-lib",
+      "local-file-lib",
+      "ms"
+    ],
+    "name": "nonregistry-sources-virtual-store",
+    "version": "1.0.0"
+  },
+  "schema_version": "1.0",
+  "source_file": "/opt/qa-detection-agents/output/_call-507e90e5f242/pnpm/nonregistry-sources-virtual-store-20261230-223258/pnpm-lock.yaml",
+  "warnings": [
+    "is-negative: lockfile resolution is a codeload tarball URL pinned by commit; classified as git from the manifest specifier. A parser mapping tarball to url will disagree.",
+    "is-negative: version 2.1.0 at the pinned commit and all registry integrity hashes were recalled from memory, not verified against the registry.",
+    "is-positive: URL dependency pointing at a registry tarball; a resolver may misreport it as registry.",
+    "linked-lib: link: dependency has no packages/snapshots entry; its own dependencies are not resolved by pnpm."
+  ]
+}
